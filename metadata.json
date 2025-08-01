@@ -1,0 +1,5 @@
+{
+  "name": "Karma Snakes & Ladders",
+  "description": "A classic game of Snakes and Ladders with a cosmic twist. Land on karma squares to spin a wheel of fortune (or misfortune), with outcomes described by generative AI to add a unique narrative to each game.",
+  "requestFramePermissions": []
+}
